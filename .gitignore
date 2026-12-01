@@ -1,0 +1,38 @@
+# =========================================================================
+# V2C LogIn – Production .gitignore
+# =========================================================================
+
+# Composer Binary
+composer.phar
+
+# Uploads and temporary files
+uploads/imports/*
+!uploads/imports/.htaccess
+!uploads/imports/.gitkeep
+
+# Exported files (preserve directory & htaccess)
+exports/*
+!exports/.htaccess
+!exports/.gitkeep
+!exports/V2C_Master_Attendance_2026.xlsx
+
+# Generated QR Codes
+assets/qr/*
+!assets/qr/.gitkeep
+
+# Environment and sensitive configuration overrides
+.env
+.env.local
+.env.*.local
+config/database.local.php
+
+# System and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
